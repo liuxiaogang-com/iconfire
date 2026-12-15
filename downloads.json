@@ -1,0 +1,29 @@
+{
+  "product": "Iconfire",
+  "channel": "official",
+  "platforms": {
+    "windows-x86_64": {
+      "version": "0.1.6",
+      "download_url": "https://go.liuxiaogang.com/iconfire-win",
+      "doubao_url": "https://go.liuxiaogang.com/iconfire-win?source=doubao",
+      "filename": "iconfire-0.1.6-win-x64.exe",
+      "size": 25949696,
+      "sha256": "93de684c470bc9554b2ced183827f1d6e768e8342f1be0cf180cd531b990961e"
+    },
+    "macos-universal": {
+      "version": "0.1.6",
+      "download_url": "https://go.liuxiaogang.com/iconfire-mac",
+      "doubao_url": "https://go.liuxiaogang.com/iconfire-mac?source=doubao",
+      "filename": "iconfire-0.1.6-macos-universal.dmg",
+      "size": 40610642,
+      "sha256": "bb7500a6d978d9639bb4725a31ede9a0d318e974d5f274d1c28929b94717fc42",
+      "architectures": [
+        "arm64",
+        "x86_64"
+      ],
+      "developer_id_signed": false,
+      "notarized": false,
+      "signing": "ad-hoc"
+    }
+  }
+}
