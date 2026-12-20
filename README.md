@@ -7,14 +7,24 @@
   <a href="assets/panel.png"><img src="assets/panel.png" width="33%" alt="主界面，可切换置顶和桌面，调整音量与背景暗度"></a>
 </p>
 
-## 下载 · 0.1.6 正式版
+## 下载 · 0.1.7 正式版
 
 | 系统 | 下载 | 打开方式 |
 | --- | --- | --- |
-| Windows x64 | [绿色版 EXE · 24.7 MiB](https://go.liuxiaogang.com/iconfire-win?source=github) | 双击运行 |
-| Mac · Apple 芯片 / Intel | [通用版 DMG · 38.7 MiB](https://go.liuxiaogang.com/iconfire-mac?source=github) | 打开 DMG，将应用拖入「应用程序」 |
+| Windows x64 | [绿色版 EXE · 24.8 MiB](https://go.liuxiaogang.com/iconfire-win?source=github) | 双击运行 |
+| Mac · Apple 芯片 / Intel | [通用版 DMG · 38.8 MiB](https://go.liuxiaogang.com/iconfire-mac?source=github) | 打开 DMG，将应用拖入「应用程序」 |
 
 Mac 版无需桌面权限。采用临时签名，未使用 Developer ID，未经 Apple 公证。[首次打开图解](MAC.md) · [核对文件](#verify)
+
+<details>
+<summary>0.1.7 更新内容</summary>
+
+- Windows 启动遇到 WebView2 资源占用时会自动重试。运行时安装失败时，可直接前往微软官网下载独立安装包。
+- 图标较多时，先用首批图标开场，其余图标在演出中补齐。
+- 西西瓜瓜的个别动画画面加载失败时会自动重试，短暂缺帧后可继续播放。
+- 改善连续启停和多屏切换时的窗口清理，补充首帧等待、恢复和退出诊断。
+
+</details>
 
 **复制给 AI 助手**
 
@@ -42,13 +52,13 @@ https://github.com/liuxiaogang-com/iconfire
 **Windows PowerShell**
 
 ```powershell
-(Get-FileHash -LiteralPath '.\iconfire-0.1.6-win-x64.exe').Hash.ToLowerInvariant()
+(Get-FileHash -LiteralPath '.\iconfire-0.1.7-win-x64.exe').Hash.ToLowerInvariant()
 ```
 
 **Mac 终端**
 
 ```sh
-shasum -a 256 "iconfire-0.1.6-macos-universal.dmg"
+shasum -a 256 "iconfire-0.1.7-macos-universal.dmg"
 ```
 
 </details>

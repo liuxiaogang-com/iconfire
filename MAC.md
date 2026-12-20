@@ -2,7 +2,7 @@
 
 [返回下载页](README.md) · [校验 DMG 文件](README.md#verify)
 
-**0.1.6 使用临时签名，未使用 Apple Developer ID 签名，也未经 Apple 公证。** 仅在确认来源可信、文件校验一致并了解风险后继续。如果系统提示「已损坏」「将损坏电脑」或检测到恶意软件，请停止并[反馈提示原文](https://github.com/liuxiaogang-com/iconfire/issues/new)。
+**0.1.7 使用临时签名，未使用 Apple Developer ID 签名，也未经 Apple 公证。** 仅在确认来源可信、文件校验一致并了解风险后继续。如果系统提示「已损坏」「将损坏电脑」或检测到恶意软件，请停止并[反馈提示原文](https://github.com/liuxiaogang-com/iconfire/issues/new)。
 
 ### 1. 打开磁盘映像
 
